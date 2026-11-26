@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+<body>
+    
+    <script>
+        var arr = ["apple","banana","cherry","mango"]
+        console.log(arr)
+        arr.push("kiwi")
+        console.log(arr)
+        arr.pop()
+        console.log(arr)
+        arr.unshift("snuphy")
+        console.log(arr)
+        arr.shift()
+        console.log(arr)
+
+        const num1 = [10,20,30,40,50]
+        const num2 = [60,70,80,90,100]
+        const num3 = num1.concat(num2)
+
+        console.log(num3)
+
+        const letter = [1,2,3,4,5,6,7,8,9]
+        letter.copyWithin(4,2,4);
+        console.log(letter)
+  
+        const don = [10,11,12,13,14,15,16,17,18,19,20]
+
+        const data = don.every(n=> n >=11)
+        console.log(data)
+
+        const even = don.filter(n=> n%2===0)
+        console.log(even)
+
+        const odd = don.filter(n=> n%2===1)
+        console.log(odd)
+
+        const sumArray = don.reduce((acc, curVal) => acc+curVal,0)
+        console.log(sumArray)
+
+    </script>
+//find the maximum element in given aarr
+//find minimum
+//find duplicate arr ellement in arr1
+//find multiplication of all element in arr
+
+
+</body>
+</html>
